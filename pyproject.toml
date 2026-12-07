@@ -20,6 +20,7 @@ dependencies = [
     "neuraloperator>=2.0.0",
     "numpy>=2.5.5",
     "pot>=0.9.7.post1",
+    "pydap>=3.5.11",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
     "scipy>=1.18.1",
